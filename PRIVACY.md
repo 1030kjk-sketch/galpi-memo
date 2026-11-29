@@ -1,9 +1,9 @@
-# 갈피 메모 개인정보 처리방침
+# Mewmo 개인정보 처리방침
 
 시행일 : 2026년 11월 17일
 
 ## 1. 기기 안에만 저장되는 것
-- 갈피 메모는 회원 가입 · 로그인이 없습니다.
+- Mewmo는 회원 가입 · 로그인이 없습니다.
 - 메모 · 사진 · 설정 · 백업은 사용자의 컴퓨터 안에만 저장되며, 개발자에게 전송되지 않습니다.
 - 광고 · 사용 통계 · 추적 도구를 쓰지 않고, 위치 · 연락처 · 기기 정보를 모으지 않습니다.
 
@@ -31,7 +31,7 @@
 
 ---
 
-# Galpi Memo Privacy Policy (summary)
+# Mewmo Privacy Policy (summary)
 
 - No account or sign-in. Memos, images, settings and backups stay on your computer and are never sent to the developer. No ads, analytics or tracking.
 - Only when you use **Share**: the shared memo's text and images, the display name you enter, and a random anonymous ID are stored on Google Firebase Realtime Database (Singapore region) so that people with the same invite code can edit together. They are used for nothing else.
