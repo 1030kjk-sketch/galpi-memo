@@ -50,7 +50,7 @@ Mewmo는 Mac · iPhone · Windows에서 쓰는 메모 앱입니다. 이 문서�
 
 ## 7. 문의처
 - 개발자 : 1030kjk-sketch
-- 문의 : 이 저장소의 Issues (https://github.com/1030kjk-sketch/galpi-memo/issues)
+- 문의 : 이 저장소의 Issues (https://github.com/1030kjk-sketch/mewmo/issues)
 
 ---
 
