@@ -4,7 +4,7 @@
 
 ## 받기 (윈도우)
 
-- [Mewmo 설치 파일 받기](../../releases/latest/download/galpi-memo-setup.exe) — 받은 파일을 두 번 누르면 설치됩니다
+- [Mewmo 설치 파일 받기](../../releases/latest/download/Mewmo-Setup.exe) — 받은 파일을 두 번 누르면 설치됩니다
 - 처음 실행할 때 'Windows의 PC 보호' 창이 뜨면 '추가 정보' → '실행'
 - 한 번 설치하면 새 버전이 나올 때 앱에 알림이 뜨고, [업데이트]를 누르면 바로 바뀝니다 (메모는 그대로)
 
